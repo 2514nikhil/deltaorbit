@@ -1,0 +1,6 @@
+{
+  "name": "Delta Orbit",
+  "description": "A cinematic 3D space combat simulator featuring photorealistic NASA planetary textures, Rayleigh atmospheric rim scattering, deep-space astronomical starfields, radiant 3D stars with anamorphic lens flares, and intense dogfights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
